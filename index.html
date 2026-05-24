@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#ff5a00">
+  <title>K-WALK</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <section class="hero">
+      <div class="kicker">THE KLFRS FIELD RITES DIVISION</div>
+      <h1>K-WALK</h1>
+      <p class="sub">A 23-minute ritual walking companion for THE K-LINE, the almost-lost, and the not-yet-found.</p>
+    </section>
+
+    <section class="panel timer-panel">
+      <div class="phase" id="phase">AWAITING DEPARTURE</div>
+      <div class="timer" id="timer">23:00</div>
+      <div class="progress"><div id="progressFill"></div></div>
+      <div class="buttons">
+        <button id="startBtn">BEGIN K-WALK</button>
+        <button id="pauseBtn" class="secondary">PAUSE</button>
+        <button id="resetBtn" class="secondary">RESET</button>
+      </div>
+    </section>
+
+    <section class="panel prompt-panel">
+      <div class="label">CURRENT INSTRUCTION</div>
+      <div class="prompt" id="prompt">Stand still. Face whichever way feels least efficient.</div>
+      <p class="small" id="promptMeta">Prompt 0 of 23</p>
+    </section>
+
+    <section class="grid">
+      <div class="tile">
+        <span>THE K-LINE</span>
+        <strong id="lineDistance">--</strong>
+      </div>
+      <div class="tile">
+        <span>BEARING TO LINE</span>
+        <strong id="bearing">--</strong>
+      </div>
+      <div class="tile">
+        <span>STEPS</span>
+        <strong id="steps">--</strong>
+      </div>
+      <div class="tile">
+        <span>SIGNAL</span>
+        <strong id="signal">DORMANT</strong>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>LOCATION</h2>
+      <p id="locationStatus">Location is optional, but the rite improves when the device knows how far you are from THE K-LINE.</p>
+      <button id="locateBtn" class="secondary">ENABLE LOCATION</button>
+    </section>
+
+    <section class="panel">
+      <h2>RITE LOG</h2>
+      <ul id="log"></ul>
+    </section>
+
+    <footer>
+      Edit <code>prompts.js</code> to change the 23 instructions. GitHub Pages compatible. Walk safely. Do not obey a prompt that would put you in danger.
+    </footer>
+  </main>
+  <script src="prompts.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
